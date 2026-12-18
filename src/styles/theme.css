@@ -1,0 +1,107 @@
+/* Blueprint engineering schematic theme — Light & Dark palettes */
+:root {
+  --font-mono: 'Noto Sans Mono Variable', 'Noto Sans Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --bg: #fdfdfe;
+  --panel: #fefeff;
+  --card: #ffffff;
+  --surface-alt: #f5f8fd;
+  --surface-hover: #edf3fc;
+
+  --ink: #0032a0;
+  --ink-strong: #00238a;
+  --ink-body: #254078;
+  --ink-soft: #5a73a8;
+  --ink-muted: #7d96c6;
+
+  --line: #6f94c9;
+  --line-mid: #c8d6ec;
+  --line-soft: #e3e9f3;
+  --grid-line: rgba(111, 148, 201, 0.16);
+
+  --active: #1f5fe0;
+  --active-hover: #174ec2;
+  --active-tint: rgba(31, 95, 224, 0.08);
+  --coral: #e54d42;
+  --coral-tint: rgba(229, 77, 66, 0.05);
+
+  /* Protocol / Packet / Layer colour tokens */
+  --c-blue: #1f5fe0;
+  --c-green: #00a86b;
+  --c-amber: #e69d00;
+  --c-purple: #7656e0;
+  --c-teal: #0e95a3;
+  --c-red: #e5202f;
+  --c-pink: #d43f8d;
+  --c-navy: #0032a0;
+  --c-grey: #6b7d9e;
+  --c-orange: #ea6419;
+
+  --badge-green-bg: #e2f8ef;
+  --badge-green-ink: #008755;
+  --badge-red-bg: #fde7e9;
+  --badge-red-ink: #cf1c29;
+
+  /* Isometric node SVG colours */
+  --iso-fill: #e9effa;
+  --iso-fill-top: #f7faff;
+  --iso-fill-side: #d8e4f7;
+  --iso-stroke: #0b3aa8;
+  --iso-glow: rgba(31, 95, 224, 0.18);
+
+  --shadow-popover: 0 12px 32px rgba(0, 35, 138, 0.12);
+  --backdrop: rgba(11, 16, 32, 0.25);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --radius: 2px;
+}
+
+:root[data-theme='dark'] {
+  --bg: #0b1020;
+  --panel: #0f1628;
+  --card: #131c33;
+  --surface-alt: #141e36;
+  --surface-hover: #1a2747;
+
+  --ink: #afc4f2;
+  --ink-strong: #d6e2ff;
+  --ink-body: #b8c8ea;
+  --ink-soft: #7f97c9;
+  --ink-muted: #5d74a6;
+
+  --line: #3c649f;
+  --line-mid: #1d304e;
+  --line-soft: #17253c;
+  --grid-line: rgba(60, 100, 159, 0.16);
+
+  --active: #2c6ef2;
+  --active-hover: #4280fa;
+  --active-tint: rgba(44, 110, 242, 0.15);
+  --coral: #f0675c;
+  --coral-tint: rgba(240, 103, 92, 0.08);
+
+  --c-blue: #3b7bff;
+  --c-green: #00a86b;
+  --c-amber: #db9100;
+  --c-purple: #8465f7;
+  --c-teal: #11a2b0;
+  --c-red: #ea3b48;
+  --c-pink: #df4d98;
+  --c-navy: #6f97f5;
+  --c-grey: #7d92b8;
+  --c-orange: #ea6c24;
+
+  --badge-green-bg: rgba(0, 239, 152, 0.14);
+  --badge-green-ink: #00ef98;
+  --badge-red-bg: rgba(255, 87, 99, 0.18);
+  --badge-red-ink: #ff7b85;
+
+  --iso-fill: #172442;
+  --iso-fill-top: #1d2d52;
+  --iso-fill-side: #111b33;
+  --iso-stroke: #7aa0f5;
+  --iso-glow: rgba(122, 160, 245, 0.25);
+
+  --shadow-popover: 0 16px 40px rgba(0, 0, 0, 0.55);
+  --backdrop: rgba(4, 7, 15, 0.65);
+}
